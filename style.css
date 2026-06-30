@@ -1,0 +1,110 @@
+.hero {
+    height: 1300px;
+    background-image: url(./src/img/Image.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+
+}
+         
+.title {
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.about img {
+    height: 420px;
+    object-fit: cover;
+}
+
+.gallery-section{
+    background:#f8f8f6;
+}
+
+.gallery-title{
+    font-family:Georgia, serif;
+    color:#0a5b43;
+}
+
+.gallery-card{
+    border-radius:12px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.gallery-img{
+    height:260px;
+    object-fit:cover;
+}
+
+.gallery-card-title{
+    font-family:Georgia, serif;
+    font-weight:700;
+}
+
+.contact-title{
+    color:#0a5b43;
+    font-family:Georgia, serif;
+    font-weight:bold;
+}
+
+.contact-box{
+    background:#f5f5f5;
+}
+
+.contact-table td{
+    padding:14px 0;
+}
+
+.donation-section{
+    background:#055437;
+}
+
+.footer-section{
+    background:#f8f8f6;
+}
+
+.footer-logo{
+    color:#0a5b43;
+    font-family:Georgia, serif;
+    font-weight:700;
+}
+
+.footer-text{
+    max-width:600px;
+    color:#666;
+    font-size:20px;
+}
+
+.footer-link{
+    color:#444;
+    font-weight:600;
+}
+
+
+.footer-icon{
+    width:50px;
+    height:50px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#444;
+    font-size:22px;
+    text-decoration:none;
+}
+
+
+.footer-copy{
+    color:#666;
+    font-weight:600;
+}
+
+.footer-small-link{
+    text-decoration:none;
+    color:#888;
+    font-size:14px;
+    text-transform:uppercase;
+}
